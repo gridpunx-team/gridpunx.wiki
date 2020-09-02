@@ -1,4 +1,4 @@
-This section contains roadmap documentation for the release milestones of the project. Bold text represents a page that is not yet created.
+This section contains roadmap documentation for the release milestones of the project. (*Bold-Text*) represents a page that is not yet created. Milestones will be based on a combination of public and private features/issues/tasks related to public code in this, the official server, and story writing. Eventually, much of the story/setting will be made available under a Creative Commons license that can be used by others to make original content.
 
 * Alpha Release
 - Phase 1: Establish Foundations ([[Pre-Alpha-Goals]])
