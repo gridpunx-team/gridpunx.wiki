@@ -5,4 +5,4 @@ This wiki will contain documents related to the ongoing development of the gridp
 The main sections for the server are:
 - [[devblog]] -- Blog articles that provide status updates about the project.
 - [[Roadmap]] -- Documented goals for release milestones of the project.
-- [[howto] -- Various documents that provide instructions for working with the gridpunx code.
+- [[howto]] -- Various documents that provide instructions for working with the gridpunx code.
