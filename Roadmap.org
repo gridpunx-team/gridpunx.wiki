@@ -1,1 +1,19 @@
-This section contains roadmap documentation for the release milestones of the project.
+This section contains roadmap documentation for the release milestones of the project. Bold text represents a page that is not yet created.
+
+* Alpha Release
+- Phase 1: Establish Foundations (*Pre-Alpha_Goals*)
+- Phase 2: Builder Testing (*Private_Alpha_Goals*)
+- Phase 3: Player Testing (*Public_Alpha_Goals*)
+
+
+* Beta Release
+- Phase 1: Implement (*Beta1_Goals*)
+- Phase 2: Refine (*Beta2_Goals*)
+- Phase 3: Test & Fix (*Beta3_Goals*)
+
+
+* First Release (v1.0)
+- Phase 1: Release Candidates (*V1-0_Release_Candidates*)
+- Phase 2: Version 1.0 (*V1-0_Goals*)
+- Phase 3: Maintenance Mode (*V1-X_Maintenance*)
+- Phase 4: Plan next release (*V2-0_Goals*)
