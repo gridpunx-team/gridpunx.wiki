@@ -1,0 +1,18 @@
+This document outlines the precise list of goals for the Pre-Alpha version of gridpunx.
+
+* Public Features
+- [ ] Basic typeclasses for essential builder/player resources (default objects, player object, npc objects, room objects).
+- [ ] Character creation system
+- [ ] System of rooms, commands, and other objects that delineates digital and physical realms.
+- [ ] System of interaction that allows players to move a representation of themselves around in the digital realm while they're actual character remains in the physical realm.
+
+
+* Official Server 
+- [ ] Build starting environment for new players.
+- [ ] Create some initial quest-lines (story arcs? chapters?) that help players establish a character in the world following a story of their choosing. This could be analogous to choosing a type pseudo-class like in some modern computer RPGs.
+
+
+* Creative Writing
+- [ ] Flesh out full background of setting.
+- [ ] Compose story elements in private.
+- [ ] Identify possibilities for Creative Commons licensing.
