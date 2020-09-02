@@ -1,6 +1,6 @@
 Welcome to the gridpunx development wiki!
 
-This wiki will contain various documents related to the ongoing development of the gridpunx server code and how to build worlds using it.
+This wiki will contain documents related to the ongoing development of the gridpunx server code and how to build worlds using it.
 
 The main sections for the server are:
 - devblog -- Blog articles that provide status updates about the project.
