@@ -3,7 +3,7 @@ This section contains roadmap documentation for the release milestones of the pr
 * Alpha Release
 - Phase 1: Establish Foundations ([[Pre-Alpha-Goals]])
 - Phase 2: Builder Testing ([[Private-Alpha-Goals]])
-- Phase 3: Player Testing (*Public-Alpha-Goals*)
+- Phase 3: Player Testing ([[Public-Alpha-Goals]])
 
 
 * Beta Release
