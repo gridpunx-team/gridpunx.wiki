@@ -1,3 +1,8 @@
+#+BEGIN_QUOTE
+*NOTE:* All development tasks for public code will be created in this repository's [[https://github.com/gridpunx-team/gridpunx/issues][Issues]] page. However, the publicly-viewable [[https://github.com/orgs/gridpunx-team/projects/1][main project board for gridpunx development]] that shows what is currently being planned and worked on is currently at the team level. This may change at some point to be integrated with the repository.
+#+END_QUOTE
+
+
 This section contains roadmap documentation for the release milestones of the project. (*Bold-Text*) represents a page that is not yet created. Milestones will be based on a combination of public and private features/issues/tasks related to public code in this, the official server, and story writing. Eventually, much of the story/setting will be made available under a Creative Commons license that can be used by others to make original content.
 
 * Alpha Release
