@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Documentation]]
+  - [[howto]]
 - [[devblog]]
 - [[Roadmap]]
-- [[howto]]
