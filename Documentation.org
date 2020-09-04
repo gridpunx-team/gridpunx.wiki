@@ -1,0 +1,20 @@
+This is the central page for developer documentation of the gridpunx code. Sections and linked pages in here will describe how the various features of the code are implemented.
+
+* typeclasses
+** Character
+
+#+BEGIN_QUOTE
+*Found in:* 
+typeclasses/characters.py
+
+
+*Utilized by:* 
+Nothing yet.
+
+*Special Notes:*
+None.
+#+END_QUOTE
+
+A Character is a player's character in the physical realm. It is simply a DefaultCharacter with two attributes:
+1. is_human, set to True
+2. hitpoints, set to 128 (with get_hitpoints function for retrieving its value)
