@@ -3,20 +3,20 @@ This document outlines the precise list of goals for the Pre-Alpha version of gr
 ## Public Features
 Basic typeclasses for essential builder/player resources (physical realm only):
 - [X] Choose License for repository
-- [ ] simple object typeclasses
-  - [ ] `physical_object` typeclass
-  - [ ] `physical_object_item` typeclass
-  - [ ] `physical_object_environment` typeclass
-  - [ ] `physical_object_thing` typeclass
-- [ ] `physical_character` typeclass
+- [ ] Simple object typeclasses
+  - [ ] `RealObject` typeclass
+  - [ ] `RealItem` typeclass
+  - [ ] `RealEnvObject` typeclass
+  - [ ] `RealThing` typeclass
+- [X] Customize the `Character` typeclass
 - [ ] NPC typeclasses
-  - [ ] `physical_npc_generic` typeclass
-  - [ ] `physical_npc_human` typeclass
-  - [ ] `physical_npc_robot` typeclass
+  - [ ] `RealNpc` generic typeclass
+  - [ ] `RealHuman` typeclass
+  - [ ] `RealRobot` typeclass
 - [ ] room typeclasses
-  - [ ] `physical_room` typeclass
-  - [ ] `physical_room_outside` typeclass
-  - [ ] `physical_room_inside` typeclass
+  - [ ] `RealRoom` typeclass
+  - [ ] `RealOutside` typeclass
+  - [ ] `RealInside` typeclass
 
 
 ## Official Server 
