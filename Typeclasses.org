@@ -1,3 +1,11 @@
+* accounts.py
+No changes have been made to the default Evennia *accounts* typeclasses.
+
+
+* channels.py
+No changes have been made to the default Evennia *channels* typeclasses.
+
+
 * characters.py
 
 ** Character
@@ -13,6 +21,14 @@
 A Character is a player's character in the physical realm. It is simply a DefaultCharacter with two attributes:
 1. is_human, set to True
 2. hitpoints, set to 100
+
+
+* exits.py
+No changes have been made to the default Evennia *exits* typeclasses.
+
+
+* objects.py
+No changes have been made to the default Evennia *objects* typeclasses.
 
 
 * rooms.py
