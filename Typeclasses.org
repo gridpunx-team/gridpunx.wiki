@@ -51,3 +51,30 @@ For now, the RealRoom is just there to establish a hierarchy of rooms.
 #+END_QUOTE
 
 The RealOutside typeclass has a script (HarshClimate) attached to it during object creation. This script *harms players every 2 minutes* alongside with a message that reminds you of how bleak and terrible it is outside, even if you are a privileged account.
+
+
+* scripts.py
+
+** Script
+
+#+BEGIN_QUOTE
+*Inherits From:* DefaultScript
+
+*Utilized by:* Nothing.
+
+*Special Notes:* None.
+#+END_QUOTE
+
+The *Script* class has not been modified from the default.
+
+** HarshClimate
+
+#+BEGIN_QUOTE
+*Inherits From:* Script
+
+*Utilized by:* rooms.RealOutside
+
+*Special Notes:* Needs an automatic override for users with higher privileges.
+#+END_QUOTE
+
+The HarshClimate script is a modified version of an example Weather script from Evennia's documentation. The modification causes the script to harm any character in the room. A means of overriding the damage was planned, but no implemented in a usable way.
