@@ -5,7 +5,6 @@ This document outlines the precise list of goals for the Private Alpha version o
   - [ ] token -- an identity object that players carry around in the physical world. May be copied or stolen.
 
 ## Official Server
-- [ ] Create some builder tools (eg. scripts, prototypes, and spawners) for common story objects.
 - [ ] Create **one** initial quest-line that helps players establish a home in the real world.
 - [ ] Make a build script to maintain world structure and allow for a world reset.
 
