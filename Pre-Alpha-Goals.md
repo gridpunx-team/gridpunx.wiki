@@ -25,6 +25,7 @@ Basic typeclasses for essential builder/player resources (physical realm only):
   - [ ] `GridObject` typeclass -- Basetype object type for everything in the digital realm
   - [ ] `GridRoom` typeclass -- Basetype object type for all rooms in the digital realm
   - [ ] `Talisman` object typeclass and command -- a special type of `GridObject` that allows a player to interact with the digital realm.
+- [ ] System of interaction that allows players to move a representation of themselves around in the digital realm while they're actual character remains in the physical realm.
 
 ## Official Server 
 - [ ] Build starting environment for new players.
