@@ -22,9 +22,9 @@ Basic typeclasses for essential builder/player resources (physical realm only):
   - [ ] terminal object -- object which allows for a grid connection.
   - [ ] NPC dialogue system -- a system to easily create dialogue for interacting with non-hostile NPCs.
 - [ ] Basic typeclasses to use in the digital realm
-  - [ ] grid_object typeclass -- Default object type for everything in the digital realm
-  - [ ] grid_room typeclass -- Default object type for all rooms in the digital realm
-  - [ ] talisman typeclass (and command?) -- a special type of grid_object that allows a player to interact with the digital realm.
+  - [ ] `GridObject` typeclass -- Basetype object type for everything in the digital realm
+  - [ ] `GridRoom` typeclass -- Basetype object type for all rooms in the digital realm
+  - [ ] `Talisman` object typeclass and command -- a special type of `GridObject` that allows a player to interact with the digital realm.
 
 ## Official Server 
 - [ ] Build starting environment for new players.
