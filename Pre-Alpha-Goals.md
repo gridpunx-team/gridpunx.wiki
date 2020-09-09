@@ -13,10 +13,10 @@ Basic typeclasses for essential builder/player resources (physical realm only):
   - [ ] `RealNpc` generic typeclass
   - [ ] `RealHuman` typeclass
   - [ ] `RealRobot` typeclass
-- [ ] room typeclasses
-  - [ ] `RealRoom` typeclass
-  - [ ] `RealOutside` typeclass
-  - [ ] `RealInside` typeclass
+- [X] room typeclasses
+  - [X] `RealRoom` typeclass
+  - [X] `RealOutside` typeclass
+  - [X] `RealInside` typeclass
 
 
 ## Official Server 
