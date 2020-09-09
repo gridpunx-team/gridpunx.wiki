@@ -1,0 +1,53 @@
+* characters.py
+
+** Character
+
+#+BEGIN_QUOTE
+*Inherits From:* DefaultCharacter
+
+*Utilized by:* Nothing yet.
+
+*Special Notes:* None.
+#+END_QUOTE
+
+A Character is a player's character in the physical realm. It is simply a DefaultCharacter with two attributes:
+1. is_human, set to True
+2. hitpoints, set to 100
+
+
+* rooms.py
+
+** RealRoom
+
+#+BEGIN_QUOTE
+*Inherits From:* DefaultRoom
+
+*Utilized by:* Nothing yet.
+
+*Special Notes:* None.
+#+END_QUOTE
+
+For now, the RealRoom is just there to establish a hierarchy of rooms.
+
+
+** RealInside
+#+BEGIN_QUOTE
+*Inherits From:* RealRoom
+
+*Utilized by:* Nothing yet.
+
+*Special Notes:* None.
+#+END_QUOTE
+
+
+
+** RealOutside
+#+BEGIN_QUOTE
+*Inherits From:* RealRoom
+
+*Utilized by:* Nothing yet.
+
+*Special Notes:* Has attached script which harms characters, even if you are a privileged account.
+#+END_QUOTE
+
+The RealOutside typeclass has a script (HarshClimate) attached to it during object creation. This script *harms players every 2 minutes* alongside with a message that reminds you of how bleak and terrible it is outside, even if you are a privileged account.
