@@ -17,10 +17,18 @@ Basic typeclasses for essential builder/player resources (physical realm only):
   - [X] `RealRoom` typeclass
   - [X] `RealOutside` typeclass
   - [X] `RealInside` typeclass
-
+- [ ] Add some slightly more advanced typeclasses for the physical realm
+  - [ ] transportation method(s) -- method(s) of moving between buildings.
+  - [ ] terminal object -- object which allows for a grid connection.
+  - [ ] NPC dialogue system -- a system to easily create dialogue for interacting with non-hostile NPCs.
+- [ ] Basic typeclasses to use in the digital realm
+  - [ ] grid_object typeclass -- Default object type for everything in the digital realm
+  - [ ] grid_room typeclass -- Default object type for all rooms in the digital realm
+  - [ ] talisman typeclass (and command?) -- a special type of grid_object that allows a player to interact with the digital realm.
 
 ## Official Server 
 - [ ] Build starting environment for new players.
+- [ ] Create some builder tools (eg. scripts, prototypes, and spawners) for common story objects.
 
 
 ## Creative Writing
