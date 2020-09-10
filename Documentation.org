@@ -1,1 +1,12 @@
-This is the central page for developer documentation of the gridpunx code. Sections and linked pages in here will describe how the various features of the code are implemented.
+This is the central page for developer documentation of the gridpunx code. 
+
+
+* Source Code documentation
+- [[Typeclasses]] -- Detailed information for all files in the =gridpunx/typeclasses= folder.
+
+* Creator documentation
+- [[howto]] -- Guides, tutorials, and basic procedures for using/modifying the code to make your own world.
+  - There are no howto documents yet. :disappointed:
+
+* External Resources
+- [[https://github.com/evennia/evennia/wiki][Evennia's Documentation]] -- The documentation for Evennia is extremely thorough, and will likely be referenced throughout the gridpunx documentation. Some of the gridpunx documentation may contain copied and modified segments of Evennia's documentation, but this will be avoided as much as possible. (*!COPYRIGHT NOTE!* If a page is copied from Evennia's documentation into the documentation from gridpunx, either in whole or in part, then attribution to the source content will be clearly given *on that page*.)
