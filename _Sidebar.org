@@ -1,7 +1,13 @@
+* The gridpunx wiki
+
+------
+
+** Primary sections:
 - [[Home]]
 - [[Documentation]]
-  - [[howto]]
 
-*Project Documents:*
+------
+
+** Development Documents:
 - [[devblog]]
 - [[Roadmap]]
