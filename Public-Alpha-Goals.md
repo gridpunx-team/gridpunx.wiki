@@ -1,9 +1,7 @@
 This document outlines the precise list of goals for the Public Alpha version of gridpunx. 
 
 ## Public Features
-- [ ] Character creation system
-- [ ] System of interaction that allows players to move a representation of themselves around in the digital realm while they're actual character remains in the physical realm.
-- [ ] Customized emote system
+(Public code features are currently undecided for Public Alpha.)
 
 
 ## Official Server 
