@@ -1,0 +1,18 @@
+#+BEGIN_QUOTE
+*Dates:* September 14 - September 27, 2020
+
+*Version(s):* 0.0.2
+#+END_QUOTE
+
+* Goals
+In short, the goals for the sprint are:
+1. Complete all recommended planning steps from Evennia's [[https://github.com/evennia/evennia/wiki/Game-Planning][Game Planning]] page.
+2. Define and streamline a better workflow for development.
+3. Get to a point where the game can be considered "playable," but only in a limited fashion. In other words: complete pre-Alpha public code goals!
+
+* Notes
+
+** 2020-09-14
+This sprint starts a little weird, and I'm essentially tying up some loose ends for the first "sprint" that was not documented while it occurred. This also includes some commits to 0.0.1, and fiddling around with branches. Branches were not utilized for the first sprint, mostly because the development workflow is still not established. In the future, each sprint will (ideally) be started on the first day of the sprint with a wiki page defining the goals, and then finished on the last day of the sprint by adding review section in the page.
+
+Further, the structure of this Sprint document might change. One of the goals of this sprint is to *define and streamline a better workflow for development*, which includes establishing how sprints are conducted/documented.
