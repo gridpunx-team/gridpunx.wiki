@@ -1,0 +1,14 @@
+#+BEGIN_QUOTE
+The first sprint was not documented while it occurred! This page was created retroactively, at the beginning of Sprint 002!
+#+END_QUOTE
+
+Sprint 001 was scheduled for August 31 to September 13, 2020, and is assigned to version 0.0.1.
+
+*Notable Events:*
+- Mostly planning and preparations. 
+  - Initial Roadmap was defined, but it is not yet finished.
+  - Started wiki pages for project documentation.
+  - Performed lots of research. Still getting up to speed with game development Evennia.
+  - Created many private notes on various ideas for the project. 
+- Established basic typeclasses with inheritance hierarchies.
+- Creative Writing for the "official" server's world was put on hold while some development decisions were made.
