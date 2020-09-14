@@ -1,1 +1,10 @@
 Blog articles from the gridpunx development team.
+
+* Sprints
+
+- [[Sprint_001]]
+- [[Sprint_002]]
+
+* Random Articles
+
+- *(None!)*
