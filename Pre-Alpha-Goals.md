@@ -3,11 +3,11 @@ This document outlines the precise list of goals for the Pre-Alpha version of gr
 ## Public Features
 Basic typeclasses for essential builder/player resources (physical realm only):
 - [X] Choose License for repository
-- [ ] Simple object typeclasses
-  - [ ] `RealObject` typeclass
-  - [ ] `RealItem` typeclass
-  - [ ] `RealEnvObject` typeclass
-  - [ ] `RealThing` typeclass
+- [X] Simple object typeclasses
+  - [X] `RealObject` typeclass
+  - [X] `RealItem` typeclass
+  - [X] `RealEnvironment` typeclass
+  - [X] `RealThing` typeclass
 - [X] Customize the `Character` typeclass
 - [ ] NPC typeclasses
   - [ ] `RealNpc` generic typeclass
@@ -31,7 +31,7 @@ Basic typeclasses for essential builder/player resources (physical realm only):
 
 ## Official Server 
 - [ ] Build starting environment for new players.
-- [ ] Create some builder tools (eg. scripts, prototypes, and spawners) for common story objects.
+- [ ] Create some builder tools (eg. builder menu, scripts, prototypes, and spawners) for common story objects.
 
 
 ## Creative Writing
