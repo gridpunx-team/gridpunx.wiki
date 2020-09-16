@@ -9,10 +9,11 @@ Basic typeclasses for essential builder/player resources (physical realm only):
   - [X] `RealEnvironment` typeclass
   - [X] `RealThing` typeclass
 - [X] Customize the `Character` typeclass
-- [ ] NPC typeclasses
-  - [ ] `RealNpc` generic typeclass
-  - [ ] `RealHuman` typeclass
-  - [ ] `RealRobot` typeclass
+- [ ] Basic NPC typeclasses
+  - [ ] `RealNpc` generic typeclass for NPC objects.
+  - [ ] `RealDialogueNPC` - Stationary talking NPC.
+  - [ ] `RealMobileNPC` - Friendly, talking, and mobile NPC.
+  - [ ] NPC dialogue system -- a system to easily create dialogue for interacting with non-hostile NPCs.
 - [X] room typeclasses
   - [X] `RealRoom` typeclass
   - [X] `RealOutside` typeclass
@@ -20,7 +21,6 @@ Basic typeclasses for essential builder/player resources (physical realm only):
 - [ ] Add some slightly more advanced typeclasses for the physical realm
   - [ ] transportation method(s) -- method(s) of moving between buildings.
   - [ ] terminal object -- object which allows for a grid connection.
-  - [ ] NPC dialogue system -- a system to easily create dialogue for interacting with non-hostile NPCs.
 - [ ] Basic typeclasses to use in the digital realm
   - [ ] `GridObject` typeclass -- Basetype object type for everything in the digital realm
   - [ ] `GridRoom` typeclass -- Basetype object type for all rooms in the digital realm
