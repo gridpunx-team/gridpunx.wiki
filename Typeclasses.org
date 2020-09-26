@@ -15,17 +15,58 @@ No changes have been made to the default Evennia *channels* typeclasses.
 
 *Utilized by:* Nothing yet.
 
-*Special Notes:* None.
+*Special Notes:* Everything here is currently temporary and subject to many changes.
 #+END_QUOTE
 
-A Character is a player's character in the physical realm. It is simply a DefaultCharacter with two attributes:
+A Character is a player's character in the physical realm. It is simply 
+a DefaultCharacter with three attributes:
 1. is_human, set to True
 2. hitpoints, set to 100
+3. gridbits, set to 16
+
+Note that this is all very much temporary. There will be two major sets 
+of changes to this typeclass in the future. One will be a RPG system of 
+various attributes and skills. Another will be an advanced health system 
+that will be reminiscent of various modern survival games. The game's
+economic system will likely add a few minor changes.
 
 
 * exits.py
 No changes have been made to the default Evennia *exits* typeclasses.
 
+
+* npc.py
+The npc.py file contains the basic commands and typeclasses used 
+for interactive NPCs.
+
+** RealTalkingNPC
+
+#+BEGIN_QUOTE
+*Inherits From:* RealObject
+
+*Utilized by:* Nothing yet.
+
+*Special Notes:* Creating an object based on this typeclass makes an NPC that tells you it has nothing to say. Each NPC should get its own file in the =typeclasses/npcs= folder
+#+END_QUOTE
+
+The RealTalkingNPC is a custom class of object that is assigned a 
+dialogue tree that a player can use to interact with as if it were
+a conversation. Currently, all this does is assign the =@talk= command
+to the object and set a lock on =@get=
+
+* npcs (folder)
+
+** gambler.py
+
+#+BEGIN_QUOTE
+*Inherits From:* RealTalkingNPC
+
+*Utilized by:* Builders
+
+*Special Notes:* Just a simple gambling game. This was created to test the viability of the NPC dialogue system.
+#+END_QUOTE
+
+This NPC essentially plays street dice with 2d12 instead of 2d6. Choosing 'any' seems to win a lot, so it may get removed from the betting options to make the game actually more of a scam. The math works out so that any double has the same chances as rolling 13 (8.33%).
 
 * objects.py
 
