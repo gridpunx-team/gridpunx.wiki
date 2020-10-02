@@ -13,6 +13,8 @@ Basic typeclasses for essential builder/player resources (physical realm only):
 - Basic NPC typeclasses
   - [x] `RealTalkingNPC` generic typeclass for NPC objects with dialogue trees.
   - [x] NPC dialogue system -- a system to easily create dialogue for interacting with non-hostile NPCs.
+- Basic mob typeclasses
+  - [ ] `RealMobileObject` generic typeclass for mobs with a simple AI.
 - room typeclasses
   - [X] `RealRoom` typeclass
   - [X] `RealOutside` typeclass
