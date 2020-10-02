@@ -1,7 +1,16 @@
 This is the central page for documentation of the gridpunx code. 
 
-* Developer (Source Code) documentation
 
+
+* Guides, tutorials, and howtos
+Guides, tutorials, and basic procedures for using/modifying the code to make your own world. More
+information is available in the [[howto]] page.
+
+*List of howto documents:*
+- There are no howto documents yet. :disappointed:
+
+
+* Developer (source code) documentation
 The source code documentation is meant for people who want to modify or improve on the gridpunx
 code.
 
@@ -10,18 +19,23 @@ code.
 - [[Typeclasses]] -- Detailed information for all files in the =gridpunx/typeclasses= folder.
 
 
-* Creator documentation
-Guides, tutorials, and basic procedures for using/modifying the code to make your own world. More
-information is available in the [[howto]] page.
+* Admin documentation
+Documentation for Admins.
 
-*List of howto documents:*
-- There are no howto documents yet. :disappointed:
+*List of Admin documents:*
+- Nothing yet :disappointed:
+
+
+* Builder documentation
+Documentation for Builders.
+
+*List of Builder documents:*
+- Nothing yet :disappointed:
 
 
 * Player documentation
 One of the main goals is to encourage the use of in-game resources for player information. Eventually, this
 section will have a few resources for players, but 
-
 
 *List of player documents:*
 - Nothing yet :disappointed:
