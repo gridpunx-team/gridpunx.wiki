@@ -17,6 +17,7 @@ code.
 *List of source code documents:*
 - [[Commands]] -- Commands (and CommandSets) that have been created or modified for gridpunx.
 - [[Typeclasses]] -- Detailed information for all files in the =gridpunx/typeclasses= folder.
+- [[World]] -- Detailed information for all files and subfolders of the =gridpunx/world= folder.
 
 
 * Admin documentation
